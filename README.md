@@ -7,7 +7,7 @@ experience spans workers’ compensation and healthcare, construction operations
 > [!IMPORTANT]
 > **Currently looking for AI/ML Researcher and Software Engineer roles.**
 >
-> Have a role in mind? Connect with me in the following links:
+> Have a role in mind? Connect with me in LinkedIn below:
 
 ## 🤝 Connect & Explore
 <p>

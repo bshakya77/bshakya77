@@ -15,7 +15,7 @@ experience spans workers’ compensation and healthcare, construction operations
 ## 🗂️ Explore my projects
 
 <details open>
-<summary><strong>🛰️ Computer vision · AMSHiNet, edge benchmarks, and disaster assessment</strong></summary>
+<summary><strong>🛰️ Computer Vision Projects</strong></summary>
 
 **AMSHiNet** uses a first pass over an aerial image to choose a grid, then uses the number of detections in each crop to decide where a finer pass is worth the compute. The notebook walks through inference and evaluation. [Explore the notebook and pipeline](https://github.com/bshakya77/adaptive-slicing)
 

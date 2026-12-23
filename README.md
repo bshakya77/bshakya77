@@ -4,6 +4,12 @@ I am an applied AI researcher and software engineer with a Ph.D. in Computer Sci
 sensing, and privacy-aware federated learning. Before my doctoral research, I spent seven years building C# and .NET applications. Project
 experience spans workers’ compensation and healthcare, construction operations, retail delivery, e-Governance, and e-learning.
 
+> [!IMPORTANT]
+> **Currently looking for AI/ML Researcher and Software Engineer roles.**
+>
+> Have a role in mind? Connect with me in the following links:
+
+## 🤝 Connect & Explore
 <p>
   <a href="https://portfolio-bijay-sand.vercel.app/" title="Portfolio"><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4bc.svg" alt="Portfolio" width="30" height="30"></a>
   &nbsp;

@@ -53,8 +53,6 @@ How reliably can a model detect unusual crop spectra when each site trains on it
 
 ## 👨‍💻 Technical skills
 
-Select a badge to open a project or the tool’s documentation.
-
 | Area | Toolkit |
 | --- | --- |
 | **🛰️ Computer vision** | [![Python](https://img.shields.io/badge/Python-166A9B?style=flat-square&logo=python&logoColor=white)](https://github.com/bshakya77/adaptive-slicing) [![PyTorch](https://img.shields.io/badge/PyTorch-166A9B?style=flat-square&logo=pytorch&logoColor=white)](https://github.com/bshakya77/HSI-Federated-Learning) [![OpenCV](https://img.shields.io/badge/OpenCV-166A9B?style=flat-square&logo=opencv&logoColor=white)](https://docs.opencv.org/) ![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-166A9B?style=flat-square&logo=ultralytics&logoColor=white)

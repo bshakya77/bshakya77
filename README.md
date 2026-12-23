@@ -15,7 +15,7 @@ experience spans workers’ compensation and healthcare, construction operations
 ## 🗂️ Explore my projects
 
 <details open>
-<summary><strong>🛰️ Computer Vision Projects</strong></summary>
+<summary><strong>🛰️ Computer Vision </strong></summary>
 
 **AMSHiNet** uses a first pass over an aerial image to choose a grid, then uses the number of detections in each crop to decide where a finer pass is worth the compute. The notebook walks through inference and evaluation. [Explore the notebook and pipeline](https://github.com/bshakya77/adaptive-slicing)
 
@@ -59,7 +59,7 @@ Select a badge to open a project or the tool’s documentation.
 | **☁️ Cloud & deployment** | [![Docker](https://img.shields.io/badge/Docker-925010?style=flat-square&logo=docker&logoColor=white)](https://docs.docker.com/) [![Linux](https://img.shields.io/badge/Linux-925010?style=flat-square&logo=linux&logoColor=white)](https://www.kernel.org/) [![AWS](https://img.shields.io/badge/AWS-925010?style=flat-square)](https://docs.aws.amazon.com/) [![Azure CI/CD](https://img.shields.io/badge/Azure%20CI%2FCD-925010?style=flat-square)](https://learn.microsoft.com/azure/devops/pipelines/) | [Portfolio](https://portfolio-bijay-sand.vercel.app/) |
 
 
-<b>My GitHub Stats</b>
+## 📊 My GitHub Stats
 
 <a href="http://www.github.com/bshakya77"><img src="https://github-readme-stats.vercel.app/api?username=bshakya77&show_icons=true&hide=stars,issues,&count_private=true&title_color=ffffff&text_color=ffffff&icon_color=22c55e&bg_color=14532d&hide_border=true&show_icons=true" alt="bshakya77's GitHub stats" /></a>
 
